@@ -62,5 +62,5 @@ I am a **Founder, Software Engineer, and AI Systems Architect** based in Kigali,
 ### Investor & Strategic Inquiries
 
 * **GitHub:** [@rodrigue-pro](https://github.com)
-* **LinkedIn:** [Connect on LinkedIn](https://linkedin.com) *(replace with your LinkedIn URL)*
-* **Direct Email:** `your-email@example.com` *(replace with your email address)*
+* **LinkedIn:** [Connect on LinkedIn](https://linkedin.com)
+* **Direct Email:**imenarodrigue26@gmail.com
