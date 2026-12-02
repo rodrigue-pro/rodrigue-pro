@@ -1,66 +1,66 @@
 <div align="center">
 
-# Rodrigue | Founder & AI Systems Architect
+# Rodrigue | Software Engineer & AI Builder
 
-**Founder of Menos · Building Scalable AI Infrastructure & High-Growth SaaS**
+**Building Menos · Scalable Web Applications & Intelligent Software**
 
-`Kigali, Rwanda` · `Open to Venture Partnerships & Strategic Investment`
+`Kigali, Rwanda` · `Open to Collaborations & New Opportunities`
 
 </div>
 
 ---
 
-### Executive Overview
+### About Me
 
-I am a **Founder, Software Engineer, and AI Systems Architect** based in Kigali, Rwanda. I design and build production-grade AI platforms and scalable software products engineered to automate complex workflows and deliver measurable business value.
+I am a **Software Engineer and AI Systems Builder** based in Kigali, Rwanda. I focus on designing and building reliable web applications and intelligent software tools that streamline everyday workflows and solve practical problems.
 
-* **Current Venture:** **Founder of Menos** — An autonomous AI research, writing, and execution platform built for modern knowledge work.
-* **Domain Expertise:** Applied Generative AI, Multi-Agent Systems, Full-Stack SaaS Architecture, and Cloud Infrastructure.
-* **Investment & Partnerships:** Open to seed-stage venture discussions, strategic alliances, and enterprise collaborations.
+* **Current Project:** **Menos** — An AI-powered research, writing, and execution platform built for modern digital work.
+* **Core Focus:** Full-Stack Web Development, Applied AI Workflows, API Design, and Cloud Deployment.
+* **Connect:** Open to technical collaborations, software engineering projects, and product discussions.
 
 ---
 
-### Flagship Venture & Core Architecture
+### Featured Project & Core Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Menos — Flagship AI Platform</h3>
-      <p><strong>Founder & Lead Architect</strong></p>
-      <p>An intelligent workflow engine that researches, clarifies intent, and executes complex writing and operational tasks with precision.</p>
-      <p><strong>Status:</strong> Active Growth & Product Expansion</p>
+      <h3>Menos — AI Workflow Platform</h3>
+      <p><strong>AI that researches. Writes. Asks first.</strong></p>
+      <p>A modern intelligence and productivity platform built to simplify research, content creation, and complex daily tasks.</p>
+      <p><strong>Status:</strong> Active Development</p>
     </td>
     <td width="50%" valign="top">
-      <h3>AI & SaaS Systems Engineering</h3>
-      <p><strong>End-to-End Technical Execution</strong></p>
-      <p>Architecting resilient full-stack web applications, low-latency AI pipelines, and scalable data infrastructure built for high-volume adoption.</p>
-      <p><strong>Focus:</strong> Autonomous Workflows & Cloud SaaS</p>
+      <h3>Full-Stack & AI Engineering</h3>
+      <p><strong>End-to-End Application Development</strong></p>
+      <p>Building fast, responsive interfaces, scalable backend APIs, and practical AI integrations engineered for performance and usability.</p>
+      <p><strong>Focus:</strong> Web Apps, Automation & AI Tools</p>
     </td>
   </tr>
 </table>
 
 ---
 
-### Technical Stack & Infrastructure
+### Technical Stack
 
-| Domain | Technologies |
+| Area | Technologies |
 | :--- | :--- |
-| **Frontend Engineering** | `React` · `TypeScript` · `Next.js` · `Tailwind CSS` |
-| **Backend & AI Systems** | `Node.js` · `Python` · `LLM Orchestration` · `REST & GraphQL APIs` |
-| **Data & Cloud Deployment** | `PostgreSQL` · `Supabase` · `Vercel` · `Git` |
+| **Frontend** | `React` · `TypeScript` · `Next.js` · `Tailwind CSS` |
+| **Backend & AI** | `Node.js` · `Python` · `LLM Integrations` · `REST & GraphQL APIs` |
+| **Database & Cloud** | `PostgreSQL` · `Supabase` · `Vercel` · `Git` |
 
 ---
 
-### Leadership & Engineering Philosophy
+### How I Build
 
-* **Zero-to-One Execution:** Rapidly transforming ambitious product visions into reliable, market-ready software.
-* **Scalability by Design:** Engineering clean, modular architectures prepared for enterprise demand and rapid user growth.
-* **AI-Native Product Strategy:** Embedding intelligent reasoning directly into core user workflows rather than treating AI as an add-on.
+* **Clean & Maintainable Code:** Writing modular, readable software that scales smoothly over time.
+* **User-Focused Design:** Prioritizing speed, clarity, and intuitive user experiences in every feature.
+* **Practical AI Integration:** Using AI where it genuinely saves time and improves output quality.
 
 ---
 
-### Investor & Strategic Inquiries
+### Get in Touch
 
 * **GitHub:** [@rodrigue-pro](https://github.com)
-* **LinkedIn:** [Connect on LinkedIn](https://linkedin.com)
-* **Direct Email:**imenarodrigue26@gmail.com
+* **LinkedIn:** [Connect on LinkedIn](https://linkedin.com) 
+* **Email:** `imenarodrigue26@gmail.com
